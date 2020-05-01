@@ -13,7 +13,7 @@ Learn about Galaxy and how to use it from these public resources.
 **SCPS Galaxy home page**
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/h8LQ0BZsDguO37S/download" width="750">
+<img src="https://cloudstor.aarnet.edu.au/plus/s/K75sRXoZ9A7fOgG/download" width="750">
 
 
 Main tools: consist of tools for analyses that are commonly used in SCPS (e.g. primer design and validation, enrichment analysis, sequence database search), and can access internally maintained information (e.g. pre-published genomes, custom annotations) and servers (e.g. Decypher, with SCPS databases installed).
