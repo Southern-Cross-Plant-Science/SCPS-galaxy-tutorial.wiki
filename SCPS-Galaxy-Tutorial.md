@@ -26,7 +26,7 @@ Main tools: consist of tools for analyses that are commonly used in SCPS (e.g. p
 3. from a list of gene IDs, retrieve the nucleotide or protein sequences
 4. find genes of your interest via a free-text search
 
-![SCPS Galaxy genomics tools](https://cloudstor.aarnet.edu.au/plus/s/eMCgY4Uucgqz5Bb/download)
+![SCPS Galaxy genomics tools](https://cloudstor.aarnet.edu.au/plus/s/eMCgY4Uucgqz5Bb/download|width=100)
 
 The **proteomics tools** capture a published methodology for proteomics analyses using Open-source tools. 3 main steps are implemented:
 1. convert raw machine outputs (wiff scans) to interchangeable data formats (mzXML, mzML, mgf), using [MSConvert](http://proteowizard.sourceforge.net/tools/msconvert.html).
