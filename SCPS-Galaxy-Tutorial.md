@@ -16,7 +16,7 @@ Learn about Galaxy and how to use it from these public resources.
 <img src="https://cloudstor.aarnet.edu.au/plus/s/K75sRXoZ9A7fOgG/download" width="750">
 
 
-Main tools: consist of tools for analyses that are commonly used in SCPS (e.g. primer design and validation, enrichment analysis, sequence database search), and can access internally maintained information (e.g. pre-published genomes, custom annotations) and servers (e.g. Decypher, with SCPS databases installed).
+Main tools: consist of tools for analyses that are commonly used in SCPS (e.g. primer design and validation, enrichment analysis, sequence database search), and can access internally maintained information (e.g. pre-published genomes, custom annotations) and servers (e.g. Decypher with SCPS databases installed, Linux file server).
 
 **SCPS Galaxy main tools**
 
@@ -54,7 +54,7 @@ The output from (3) could be further analysed using the MS-Windows-based [Skylin
 
 Click on each tool to see the Menu of each tool, and be acquainted with the function of each tool, the needed input data, the adjustable parameters, the databases available (if required) for each tool.  
 Each tool could be used on their own, or as part of an analysis workflow.  
-The Decypher Tera-blastP interface tool is shown below, it's fairly intuitive to use.  
+The **Decypher Tera-blastP** interface tool is shown below as an example. It's fairly intuitive to use.  
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/S51WanwVbvfbRn2/download" width="750">
 
@@ -68,7 +68,7 @@ Tools:
 (1) Find-gene-by-terms , (2) Get FASTA sequences by ID/ID-region, (3) Primer3_BASIC, (4) primersearch_EMBOSS
 
 Step-by-step:
-1. click on tools pane -> [Find-gene-by-terms]. 
+1. click on tools pane -> [**Find-gene-by-terms**]. 
 2. On the menu pane, select "Macadamia HAES 741 ..." from the "Which genome do you wish to search?" dropdown (it's pre-selected already anyway).
 3. On the menu pane "Search term" area, type "flowering", then click "Execute". 
 
@@ -94,7 +94,7 @@ Clicking on the **EYE icon** gives a full view of the output in the Main pane.
 There are several columns in this output. The relevant info you need to extract the nucleotide sequences is the GENE ID, which is **Column 1**. This info will be used in the next tool.  
 *Note that the column where gene IDs are stored may vary from genome to genome*.
 
-4. Click on the tool pane -> [Get FASTA sequences by ID/ID-region]. the main menu will ask which data input it needs in "Select (gene)ID/region list". Choose the output from the previous step (#2 in the history pane).  
+4. Click on the tool pane -> [**Get FASTA sequences by ID/ID-region**]. the main menu will ask which data input it needs in "Select (gene)ID/region list". Choose the output from the previous step (#2 in the history pane).  
 Select Column: 1 for the gene ID column dropdown.  
 In the "Will you select a reference genome from your history or use a built-in genome database?" area, select "Use a built-in gene/peptide database". *NOTE: this database is internally built at SCPS.*  
 Choose "M. integrifolia HAES 741 v3 transcripts" in "Select reference database", then finally click "Execute"
@@ -109,17 +109,17 @@ The tool will then extract the fasta sequences for each gene ID in column 1 and 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/1opD7ul0RAhbFdF/download" width="750">
 
 
-5. To find primers for ONE of the output sequences, we will use [Primer3_BASIC] tool.  
+5. To find primers for ONE of the output sequences, we will use [**Primer3_BASIC**] tool.  
 First, you need to copy one FASTA sequence first from the main pane view (select sequence + highlight, right-click Copy).  
-Then use the [Get Data -> Upload File] tool, select "Paste/Fetch data", and paste your sequence to the area.  
+Then use the [**Get Data -> Upload File**] tool, select "Paste/Fetch data", and paste your sequence to the area.  
 You may wish to rename the file to something to remind you of this data (in the example, "sequence1").  
-Click "start" and "close", the upload will continue.
+Click "Start" and "Close", the upload will continue.
 
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/DtrNn8SJYHztgQ5/download" width="750">
 
 
-Once the file is in history pane, click on [Primer3_BASIC], and select the uploaded sequence as input file.
+Once the file is in history pane, click on [**Primer3_BASIC**], and select the uploaded sequence as input file.
 
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/WX55agzBmnQFi3J/download" width="750">
@@ -133,9 +133,9 @@ Use the default settings for now. Scroll down the menu, and click on "Execute". 
 
 You can now see the top primer pair designed and the location in the target sequence. Inspect the entire output in the Main pane.
 
-6. Primer pairs can optionally be validated for multiple hits in the target genome (if available) using [primersearch_EMBOSS].  
-Copy the primer pairs first from the main pane output into the paste are of the [Get Data -> Upload File] tool, then edit in-place to reformat to the same as shown in the figure.  
-After upload, use this file as input data for [primersearch_EMBOSS].
+6. Primer pairs can optionally be validated for multiple hits in the target genome (if available) using [**primersearch_EMBOSS**].  
+Copy the primer pairs first from the main pane output into the paste are of the [**Get Data -> Upload File**] tool, then edit in-place to reformat to the same as shown in the figure.  
+After upload, use this file as input data for [**primersearch_EMBOSS**].
 
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/67GdeBxKf9Ipmcv/download" width="750">
@@ -159,6 +159,8 @@ Proteomics analysis tutorial: from raw wiff scan files to discovered peptides/pr
 Flow:
 
 wiff/scan file(s) --> **MSConvert** --> mzXML file(s) --> **MSFragger** --> pepXML file(s) --> **Philosopher prepareDB / Philosopher peptideProphet / Philosopher proteinProphet** --> peptide/protein detected (tsv); Skyline-ready data (interact*.pep.xml)
+
+Tools:
 
 1. MSConvert: Convert raw wiff/scan files to mzXML
 2. MSFragger peptide identifier : mzXML to pepXML
