@@ -92,10 +92,20 @@ Use the default settings for now. Click on "Execute". After running, check the o
 
 ![uc1 primer3 output](https://cloudstor.aarnet.edu.au/plus/s/h4QtiBxARRzW3RF/download)
 
-You can now see the top primer pair designed and the location in the target sequence. Look through the entire output in the Main pane.
+You can now see the top primer pair designed and the location in the target sequence. Inspect the entire output in the Main pane.
 
 6. Primer pairs can optionally be validated for multiple hits in the target genome (if available) using [primersearch_EMBOSS]. 
-Copy the primer pairs first from the main pane output into the paste are of the [Get Data -> Upload File] tool, then reformat to the same format shown in the figure. After upload, use this file as input data for [primersearch_EMBOSS].
+Copy the primer pairs first from the main pane output into the paste are of the [Get Data -> Upload File] tool, then edit in-place to reformat to the same as shown in the figure. After upload, use this file as input data for [primersearch_EMBOSS].
 
 ![uc1 primersearch input](https://cloudstor.aarnet.edu.au/plus/s/67GdeBxKf9Ipmcv/download)
+
+We have the macadamia genome database, which we'll use to search the primer pair against.
+
+![uc1 primersearch menu](https://cloudstor.aarnet.edu.au/plus/s/JEFE9clTKSEeQcc/download)
+
+After executing the tool, view the output in the Main pane. You can see that in this example, the top primer pair hits only ONE position in the genome, hence it's unique.
+
+![uc1 primersearch output](https://cloudstor.aarnet.edu.au/plus/s/nmOQvdkCKf4XYZi/download)
+
+## Use case 2: Proteomics analysis tutorial
 
