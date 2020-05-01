@@ -33,6 +33,29 @@ The **proteomics tool**s capture a published methodology for proteomics analyses
 2. first pass identification of peptides and proteins using a known database, using [MSFragger](https://msfragger.nesvilab.org/).
 3. statistical refinement of the first-pass identification, ultimately leading to the final identified sets of proteins/peptides and the respective spectral counts, using [Philosopher](https://philosopher.nesvilab.org/).
 Proteomics analyses could be done per-sample, or as a multisample batch process using [FragPipe](http://fragpipe.nesvilab.org/).
-The output from (3) could be further analysed using the MS-Windows-based [Skyline](https://skyline.ms/project/home/software/Skyline/begin.view)suite.
+The output from (3) could be further analysed using the MS-Windows-based [Skyline](https://skyline.ms/project/home/software/Skyline/begin.view) suite.
 
 ![SCPS Galaxy proteomics tools](https://cloudstor.aarnet.edu.au/plus/s/9j97kdoopcKmEYK/download)
+
+**SSR Discovery** implements a published [SSR discovery](http://net.imbe.fr/~emeglecz/qdd.html) pipeline, useful in many genetics applications.
+
+
+**Click on each tool to see the Menu of each tool, and be acquainted with the needed input data, the adjustable parameters, the databases available (if required) for each tool**
+
+
+
+## USE CASES
+Activity: You wish to find candidate genes for *flowering* in macadamia, and design gene-based primers for these genes.
+
+Tools:
+ 
+(1) Find-gene-by-terms , (2) Get FASTA sequences by ID/ID-region, (3) Primer3_BASIC, (4) primersearch_EMBOSS
+
+Step-by-step:
+1. click on tools pane -> [Find-gene-by-terms]. 
+2. On the menu pane, select [Macadamia HAES 741 ...] from the "Which genome do you wish to search?" dropdown (it's pre-selected already anyway).
+3. On the menu pane "Search term" area, type "flowering"
+
+![Use case 1-1](https://cloudstor.aarnet.edu.au/plus/s/2Qfqfcn5HzRzuVy/download)
+
+
