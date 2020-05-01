@@ -1,7 +1,7 @@
 # Welcome to Southern Cross Plant Science Galaxy Tutorial wiki
 
 ## Public Resources
-Learn about Galaxy from these public resources.
+Learn about Galaxy and how to use it from these public resources.
 * [Galaxy 101 at Melbourne Bioinformatics](https://www.melbournebioinformatics.org.au/tutorials/tutorials/galaxy_101/galaxy_101/)
 
 * [Learn Galaxy](https://galaxyproject.org/learn/) (from Galaxy Project)
