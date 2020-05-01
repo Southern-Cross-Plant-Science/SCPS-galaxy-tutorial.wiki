@@ -65,18 +65,37 @@ You can click on the output object to view the content of the output. Clicking o
 
 ![usecase1_viewOutput](https://cloudstor.aarnet.edu.au/plus/s/IFOLjwoFOPDWIkQ/download)
 
-There are several columns in this output. The relevant info you need to extract the nucleotide sequences is the GENE ID, which is **Column 1**. This info will be used in the next tool.
+There are several columns in this output. The relevant info you need to extract the nucleotide sequences is the GENE ID, which is **Column 1**. This info will be used in the next tool. *Note that the column where gene IDs are stored may vary from genome to genome*.
 
 4. Click on the tool pane -> [Get FASTA sequences by ID/ID-region]. the main menu will ask which data input it needs in (Select (gene)ID/region list). Choose the output from the previous step (#2 in the history pane).
 Select Column: 1 for the gene ID column dropdown. 
 In the "Will you select a reference genome from your history or use a built-in genome database?" area, select "Use a built-in gene/peptide database". *NOTE: this database is internally built at SCPS.* 
-Choose [M. integrifolia HAES 741 v3 transcripts] in "Select reference database", then finally click "Execute"
+Choose "M. integrifolia HAES 741 v3 transcripts" in "Select reference database", then finally click "Execute"
 
-![usecase1 get fasta](https://cloudstor.aarnet.edu.au/plus/s/ul0CrevcwMuSb7L)
+![usecase1 get fasta](https://cloudstor.aarnet.edu.au/plus/s/ul0CrevcwMuSb7L/download)
 
 The tool will then extract the fasta sequences for each gene ID in column 1 and place it on the history pane as output. After execution, you can view the output in main pane as before.
 
 ![usecase1 getfasta output](https://cloudstor.aarnet.edu.au/plus/s/1opD7ul0RAhbFdF/download)
 
+5. To find primers for ONE of the output sequences, we will use [Primer3_BASIC] tool.
+First, you need to copy one FASTA sequence first from the main pane view (select and highlight, right-click Copy). 
+Then use the [Get Data -> Upload File] tool, select "Paste/Fetch data", and paste your sequence to the area. You may wish to rename the file to something to remind you of this data (in the example, sequence1). Click "start" and "close", the upload will continue.
 
+![usecase1 upload fasta dialog](https://cloudstor.aarnet.edu.au/plus/s/DtrNn8SJYHztgQ5/download)
+
+Once the file is in history pane, click on [Primer3_BASIC], and select the uploaded sequence as input file.
+
+![uc1 primer3 menu](https://cloudstor.aarnet.edu.au/plus/s/WX55agzBmnQFi3J/download)
+
+Use the default settings for now. Click on "Execute". After running, check the output in the history pane.
+
+![uc1 primer3 output](https://cloudstor.aarnet.edu.au/plus/s/h4QtiBxARRzW3RF/download)
+
+You can now see the top primer pair designed and the location in the target sequence. Look through the entire output in the Main pane.
+
+6. Primer pairs can optionally be validated for multiple hits in the target genome (if available) using [primersearch_EMBOSS]. 
+Copy the primer pairs first from the main pane output into the paste are of the [Get Data -> Upload File] tool, then reformat to the same format shown in the figure. After upload, use this file as input data for [primersearch_EMBOSS].
+
+![uc1 primersearch input](https://cloudstor.aarnet.edu.au/plus/s/67GdeBxKf9Ipmcv/download)
 
