@@ -13,3 +13,9 @@
 SCPS Galaxy home page
 
 ![SCPS Galaxy](https://cloudstor.aarnet.edu.au/plus/s/h8LQ0BZsDguO37S/download)
+
+Main tools: consist of tools for analyses that are commonly used in SCPS, and can access internally maintained information (e.g. pre-published genomes, custom annotations) and servers (e.g Decypher, with SCPS databases installed).
+
+SCPS Galaxy main tools
+
+![SCPS Galaxy main tools](https://cloudstor.aarnet.edu.au/plus/s/6QpjJqILIcqYEUM/download)
