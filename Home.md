@@ -1,1 +1,2 @@
-Welcome to the SCPS-galaxy wiki!
+#SCPS Github repository
+
