@@ -18,7 +18,7 @@ Main tools: consist of tools for analyses that are commonly used in SCPS (e.g. p
 
 **SCPS Galaxy main tools**
 
-![SCPS Galaxy main tools](https://cloudstor.aarnet.edu.au/plus/s/6QpjJqILIcqYEUM/download)
+![scps_galaxy_maintools](https://cloudstor.aarnet.edu.au/plus/s/Bn08iEe1ffjTE6N/download)
 
 **Genomics tools** is a collection of utilities to search and retrieve information/data from SCPS focus genomes. For a genome of interest, you can:
 1. view genome-wide annotation (if done already) of genomes
@@ -26,7 +26,7 @@ Main tools: consist of tools for analyses that are commonly used in SCPS (e.g. p
 3. from a list of gene IDs, retrieve the nucleotide or protein sequences
 4. find genes of your interest via a free-text search
 
-![SCPS Galaxy genomics tools](https://cloudstor.aarnet.edu.au/plus/s/eMCgY4Uucgqz5Bb/download)
+![scps galaxy genomics](https://cloudstor.aarnet.edu.au/plus/s/HdLkQXyzPim6ZHw/download)
 
 The **proteomics tools** capture a published methodology for proteomics analyses using Open-source tools. 3 main steps are implemented:
 1. convert raw machine outputs (wiff scans) to interchangeable data formats (mzXML, mzML, mgf), using [MSConvert](http://proteowizard.sourceforge.net/tools/msconvert.html).
@@ -35,13 +35,13 @@ The **proteomics tools** capture a published methodology for proteomics analyses
 Proteomics analyses could be done per-sample, or as a multisample batch process using [FragPipe](http://fragpipe.nesvilab.org/).
 The output from (3) could be further analysed using the MS-Windows-based [Skyline](https://skyline.ms/project/home/software/Skyline/begin.view) suite.
 
-![SCPS Galaxy proteomics tools](https://cloudstor.aarnet.edu.au/plus/s/9j97kdoopcKmEYK/download)
+![scps galaxy proteomics](https://cloudstor.aarnet.edu.au/plus/s/EX3iTDWiGdd740c/download)
 
 **SSR Discovery** implements a published [SSR discovery](http://net.imbe.fr/~emeglecz/qdd.html) pipeline, useful in many genetics applications.
 
-![QDD SSR discovery pipeline](https://cloudstor.aarnet.edu.au/plus/s/jCRIraZYy5imE4X/download)
+![qdd ssr discovery](https://cloudstor.aarnet.edu.au/plus/s/6opS4QaAcUe5Rxq/download)
 
-**Click on each tool to see the Menu of each tool, and be acquainted with the needed input data, the adjustable parameters, the databases available (if required) for each tool**. Each tool could be used on their own, or as part of an analysis workflow.
+## **Click on each tool to see the Menu of each tool, and be acquainted with the function of each tool, the needed input data, the adjustable parameters, the databases available (if required) for each tool**. Each tool could be used on their own, or as part of an analysis workflow.
 
 ## USE CASES
 ### Use case 1
