@@ -10,3 +10,5 @@
 
 .. is a specialized deployment of Galaxy with tools and datasets specific to the needs of Southern Cross Plant Science research center.
 
+SCPS Galaxy home page
+![SCPS Galaxy home page](https://cloudstor.aarnet.edu.au/plus/s/h8LQ0BZsDguO37S)
