@@ -39,10 +39,9 @@ The output from (3) could be further analysed using the MS-Windows-based [Skylin
 
 **SSR Discovery** implements a published [SSR discovery](http://net.imbe.fr/~emeglecz/qdd.html) pipeline, useful in many genetics applications.
 
+![QDD SSR discovery pipeline](https://cloudstor.aarnet.edu.au/plus/s/jCRIraZYy5imE4X/download)
 
-**Click on each tool to see the Menu of each tool, and be acquainted with the needed input data, the adjustable parameters, the databases available (if required) for each tool**
-
-
+**Click on each tool to see the Menu of each tool, and be acquainted with the needed input data, the adjustable parameters, the databases available (if required) for each tool**. Each tool could be used on their own, or as part of an analysis workflow.
 
 ## USE CASES
 Activity: You wish to find candidate genes for *flowering* in macadamia, and design gene-based primers for these genes.
@@ -54,8 +53,30 @@ Tools:
 Step-by-step:
 1. click on tools pane -> [Find-gene-by-terms]. 
 2. On the menu pane, select [Macadamia HAES 741 ...] from the "Which genome do you wish to search?" dropdown (it's pre-selected already anyway).
-3. On the menu pane "Search term" area, type "flowering"
+3. On the menu pane "Search term" area, type "flowering", then click [Execute]. 
 
 ![Use case 1-1](https://cloudstor.aarnet.edu.au/plus/s/2Qfqfcn5HzRzuVy/download)
+
+Galaxy will run the program and you can see in the history pane the progress of search. After it finishes running (the object in history pane turns GREEN). 
+
+![usecase1_finished](https://cloudstor.aarnet.edu.au/plus/s/q1eMlmNWjjyHIrM/download)
+
+You can click on the output object to view the content of the output. Clicking on the **name of the output** object gives a preview of the output in the history pane. Clicking on the **EYE icon** gives a full view of the output in the Main pane.
+
+![usecase1_viewOutput](https://cloudstor.aarnet.edu.au/plus/s/IFOLjwoFOPDWIkQ/download)
+
+There are several columns in this output. The relevant info you need to extract the nucleotide sequences is the GENE ID, which is **Column 1**. This info will be used in the next tool.
+
+4. Click on the tool pane -> [Get FASTA sequences by ID/ID-region]. the main menu will ask which data input it needs in (Select (gene)ID/region list). Choose the output from the previous step (#2 in the history pane).
+Select Column: 1 for the gene ID column dropdown. 
+In the "Will you select a reference genome from your history or use a built-in genome database?" area, select "Use a built-in gene/peptide database". *NOTE: this database is internally built at SCPS.* 
+Choose [M. integrifolia HAES 741 v3 transcripts] in "Select reference database", then finally click "Execute"
+
+![usecase1 get fasta](https://cloudstor.aarnet.edu.au/plus/s/ul0CrevcwMuSb7L)
+
+The tool will then extract the fasta sequences for each gene ID in column 1 and place it on the history pane as output. After execution, you can view the output in main pane as before.
+
+![usecase1 getfasta output](https://cloudstor.aarnet.edu.au/plus/s/1opD7ul0RAhbFdF/download)
+
 
 
