@@ -20,8 +20,7 @@ Main tools: consist of tools for analyses that are commonly used in SCPS (e.g. p
 
 **SCPS Galaxy main tools**
 
-
-![scps_galaxy_maintools](https://cloudstor.aarnet.edu.au/plus/s/Bn08iEe1ffjTE6N/download)
+<img src="https://cloudstor.aarnet.edu.au/plus/s/RBw1YKJhu6uCOAd/download" width="200">
 
 
 **Genomics tools** is a collection of utilities to search and retrieve information/data from SCPS focus genomes. For a genome of interest, you can:
@@ -31,7 +30,7 @@ Main tools: consist of tools for analyses that are commonly used in SCPS (e.g. p
 4. find genes of your interest via a free-text search
 
 
-![scps galaxy genomics](https://cloudstor.aarnet.edu.au/plus/s/HdLkQXyzPim6ZHw/download)
+<img src="https://cloudstor.aarnet.edu.au/plus/s/eMCgY4Uucgqz5Bb/download" width="200">
 
 
 The **proteomics tools** capture a published methodology for proteomics analyses using Open-source tools. 3 main steps are implemented:
@@ -42,19 +41,23 @@ Proteomics analyses could be done per-sample, or as a multisample batch process 
 The output from (3) could be further analysed using the MS-Windows-based [Skyline](https://skyline.ms/project/home/software/Skyline/begin.view) suite.
 
 
-![scps galaxy proteomics](https://cloudstor.aarnet.edu.au/plus/s/EX3iTDWiGdd740c/download)
+<img src="https://cloudstor.aarnet.edu.au/plus/s/9j97kdoopcKmEYK/download" width="200">
 
 
 **SSR Discovery** implements a published [SSR discovery](http://net.imbe.fr/~emeglecz/qdd.html) pipeline, useful in many genetics applications.
 
 
-![qdd ssr discovery](https://cloudstor.aarnet.edu.au/plus/s/6opS4QaAcUe5Rxq/download)
+<img src="https://cloudstor.aarnet.edu.au/plus/s/jCRIraZYy5imE4X/download" width="200">
 
 
 ## **EXPLORE THE TOOLS!**
 
 Click on each tool to see the Menu of each tool, and be acquainted with the function of each tool, the needed input data, the adjustable parameters, the databases available (if required) for each tool.  
-Each tool could be used on their own, or as part of an analysis workflow.
+Each tool could be used on their own, or as part of an analysis workflow.  
+The Decypher Tera-blastP interface tool is shown below, it's fairly intuitive to use.  
+
+<img src="https://cloudstor.aarnet.edu.au/plus/s/S51WanwVbvfbRn2/download" width="750">
+
 
 ## USE CASES
 ### Use case 1
