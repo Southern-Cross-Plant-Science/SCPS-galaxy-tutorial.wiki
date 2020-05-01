@@ -12,7 +12,9 @@ Learn about Galaxy and how to use it from these public resources.
 
 **SCPS Galaxy home page**
 
-![SCPS Galaxy](https://cloudstor.aarnet.edu.au/plus/s/h8LQ0BZsDguO37S/download)
+
+<img src="https://cloudstor.aarnet.edu.au/plus/s/h8LQ0BZsDguO37S/download" width="750">
+
 
 Main tools: consist of tools for analyses that are commonly used in SCPS (e.g. primer design and validation, enrichment analysis, sequence database search), and can access internally maintained information (e.g. pre-published genomes, custom annotations) and servers (e.g. Decypher, with SCPS databases installed).
 
@@ -68,13 +70,14 @@ Step-by-step:
 3. On the menu pane "Search term" area, type "flowering", then click "Execute". 
 
 
-![Use case 1-1](https://cloudstor.aarnet.edu.au/plus/s/2Qfqfcn5HzRzuVy/download)
+<img src="https://cloudstor.aarnet.edu.au/plus/s/2Qfqfcn5HzRzuVy/download" width="750">
 
 
 Galaxy will run the program and you can see in the history pane the progress of search. After it finishes running (the object in history pane turns GREEN). 
 
 
-![usecase1_finished](https://cloudstor.aarnet.edu.au/plus/s/q1eMlmNWjjyHIrM/download)
+<img src="https://cloudstor.aarnet.edu.au/plus/s/q1eMlmNWjjyHIrM/download" width="750">
+
 
 
 You can click on the output object to view the content of the output.  
@@ -82,7 +85,7 @@ Clicking on the **name of the output** object gives a preview of the output in t
 Clicking on the **EYE icon** gives a full view of the output in the Main pane.
 
 
-![usecase1_viewOutput](https://cloudstor.aarnet.edu.au/plus/s/IFOLjwoFOPDWIkQ/download)
+<img src="https://cloudstor.aarnet.edu.au/plus/s/IFOLjwoFOPDWIkQ/download" width="750">
 
 
 There are several columns in this output. The relevant info you need to extract the nucleotide sequences is the GENE ID, which is **Column 1**. This info will be used in the next tool.  
@@ -94,35 +97,35 @@ In the "Will you select a reference genome from your history or use a built-in g
 Choose "M. integrifolia HAES 741 v3 transcripts" in "Select reference database", then finally click "Execute"
 
 
-![usecase1 get fasta](https://cloudstor.aarnet.edu.au/plus/s/ul0CrevcwMuSb7L/download)
+<img src="https://cloudstor.aarnet.edu.au/plus/s/ul0CrevcwMuSb7L/download" width="750">
 
 
 The tool will then extract the fasta sequences for each gene ID in column 1 and place it on the history pane as output.  After execution, you can view the output in main pane as before.
 
 
-![usecase1 getfasta output](https://cloudstor.aarnet.edu.au/plus/s/1opD7ul0RAhbFdF/download)
+<img src="https://cloudstor.aarnet.edu.au/plus/s/1opD7ul0RAhbFdF/download" width="750">
 
 
-5. To find primers for ONE of the output sequences, we will use [Primer3_BASIC] tool.
+5. To find primers for ONE of the output sequences, we will use [Primer3_BASIC] tool.  
 First, you need to copy one FASTA sequence first from the main pane view (select sequence + highlight, right-click Copy).  
 Then use the [Get Data -> Upload File] tool, select "Paste/Fetch data", and paste your sequence to the area.  
 You may wish to rename the file to something to remind you of this data (in the example, "sequence1").  
 Click "start" and "close", the upload will continue.
 
 
-![usecase1 upload fasta dialog](https://cloudstor.aarnet.edu.au/plus/s/DtrNn8SJYHztgQ5/download)
+<img src="https://cloudstor.aarnet.edu.au/plus/s/DtrNn8SJYHztgQ5/download" width="750">
 
 
 Once the file is in history pane, click on [Primer3_BASIC], and select the uploaded sequence as input file.
 
 
-![uc1 primer3 menu](https://cloudstor.aarnet.edu.au/plus/s/WX55agzBmnQFi3J/download)
+<img src="https://cloudstor.aarnet.edu.au/plus/s/WX55agzBmnQFi3J/download" width="750">
 
 
 Use the default settings for now. Scroll down the menu, and click on "Execute". After running, check the output in the history pane.
 
 
-![uc1 primer3 output](https://cloudstor.aarnet.edu.au/plus/s/h4QtiBxARRzW3RF/download)
+<img src="https://cloudstor.aarnet.edu.au/plus/s/h4QtiBxARRzW3RF/download" width="750">
 
 
 You can now see the top primer pair designed and the location in the target sequence. Inspect the entire output in the Main pane.
@@ -132,19 +135,19 @@ Copy the primer pairs first from the main pane output into the paste are of the 
 After upload, use this file as input data for [primersearch_EMBOSS].
 
 
-![uc1 primersearch input](https://cloudstor.aarnet.edu.au/plus/s/67GdeBxKf9Ipmcv/download)
+<img src="https://cloudstor.aarnet.edu.au/plus/s/67GdeBxKf9Ipmcv/download" width="750">
 
 
 We have the macadamia genome database, which we'll use to search the primer pair against.
 
 
-![uc1 primersearch menu](https://cloudstor.aarnet.edu.au/plus/s/JEFE9clTKSEeQcc/download)
+<img src="https://cloudstor.aarnet.edu.au/plus/s/JEFE9clTKSEeQcc/download" width="750">
 
 
 After executing the tool, view the output in the Main pane. You can see that in this example, the top primer pair hits only ONE position in the genome, hence it's unique.
 
 
-![uc1 primersearch output](https://cloudstor.aarnet.edu.au/plus/s/nmOQvdkCKf4XYZi/download)
+<img src="https://cloudstor.aarnet.edu.au/plus/s/nmOQvdkCKf4XYZi/download" width="750">
 
 
 ### Use case 2
