@@ -41,7 +41,11 @@ The output from (3) could be further analysed using the MS-Windows-based [Skylin
 
 ![qdd ssr discovery](https://cloudstor.aarnet.edu.au/plus/s/6opS4QaAcUe5Rxq/download)
 
-## **Click on each tool to see the Menu of each tool, and be acquainted with the function of each tool, the needed input data, the adjustable parameters, the databases available (if required) for each tool**. Each tool could be used on their own, or as part of an analysis workflow.
+## **EXPLORE THE TOOLS!**
+
+Click on each tool to see the Menu of each tool, and be acquainted with the function of each tool, the needed input data, the adjustable parameters, the databases available (if required) for each tool. 
+
+Each tool could be used on their own, or as part of an analysis workflow.
 
 ## USE CASES
 ### Use case 1
