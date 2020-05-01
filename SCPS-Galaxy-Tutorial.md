@@ -7,3 +7,6 @@
 [Learn Galaxy](https://galaxyproject.org/learn/) (from Galaxy Project)
 
 ## SCPS Galaxy
+
+.. is a specialized deployment of Galaxy with tools and datasets specific to the needs of Southern Cross Plant Science research center.
+
