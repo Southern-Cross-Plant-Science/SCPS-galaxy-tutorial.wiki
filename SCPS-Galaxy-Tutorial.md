@@ -1,21 +1,38 @@
 # Welcome to Southern Cross Plant Science Galaxy Tutorial wiki
 
 ## Public Resources
-
+Learn about Galaxy from these public resources.
 * [Galaxy 101 at Melbourne Bioinformatics](https://www.melbournebioinformatics.org.au/tutorials/tutorials/galaxy_101/galaxy_101/)
 
 * [Learn Galaxy](https://galaxyproject.org/learn/) (from Galaxy Project)
 
-## SCPS Galaxy
+## Introduction to SCPS Galaxy
 
 .. is a specialized deployment of Galaxy with tools and datasets specific to the needs of Southern Cross Plant Science research center.
 
-SCPS Galaxy home page
+**SCPS Galaxy home page**
 
 ![SCPS Galaxy](https://cloudstor.aarnet.edu.au/plus/s/h8LQ0BZsDguO37S/download)
 
-Main tools: consist of tools for analyses that are commonly used in SCPS, and can access internally maintained information (e.g. pre-published genomes, custom annotations) and servers (e.g Decypher, with SCPS databases installed).
+Main tools: consist of tools for analyses that are commonly used in SCPS (e.g. primer design and validation, enrichment analysis, sequence database search), and can access internally maintained information (e.g. pre-published genomes, custom annotations) and servers (e.g Decypher, with SCPS databases installed).
 
-SCPS Galaxy main tools
+**SCPS Galaxy main tools**
 
 ![SCPS Galaxy main tools](https://cloudstor.aarnet.edu.au/plus/s/6QpjJqILIcqYEUM/download)
+
+**Genomics tools**: is a collection of utilities to search and retrieve information/data from SCPS focus genomes. For a genome of interest, you can:
+1. view genome-wide annotation (if done already) of genomes
+2. get the annotation of subset list of gene IDs of interest
+3. from a list of gene IDs, retrieve the nucleotide or protein sequences
+4. find genes of your interest via a free-text search
+
+![SCPS Galaxy genomics tools](https://cloudstor.aarnet.edu.au/plus/s/eMCgY4Uucgqz5Bb/download)
+
+The **proteomics tool**s capture a published methodology for proteomics analyses using Open-source tools. 3 main steps are implemented:
+1. convert raw machine outputs (wiff scans) to interchangeable data formats (mzXML, mzML, mgf), using [MSConvert](http://proteowizard.sourceforge.net/tools/msconvert.html).
+2. first pass identification of peptides and proteins using a known database, using [MSFragger](https://msfragger.nesvilab.org/).
+3. statistical refinement of the first-pass identification, ultimately leading to the final identified sets of proteins/peptides and the respective spectral counts, using Philosopher.
+Proteomics analyses could be done per-sample, or as a multisample batch process.
+The output from (3) could be further analysed using the Skyline suite.
+
+![SCPS Galaxy proteomics tools](https://cloudstor.aarnet.edu.au/plus/s/9j97kdoopcKmEYK/download)
