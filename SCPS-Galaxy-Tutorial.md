@@ -302,8 +302,7 @@ There are 4 outputs in Galaxy that will be in the History pane: the FDR cutoff s
 
 
 
-To get/use the **
-interact.<samples>.pep.xml files**, either download them to your local computer via scp to the Linux server, OR , import these files one-at-a-time into Galaxy using the tool [**SCPS_server_file_uploader**].
+To get/use the interact.*yoursamples*.pep.xml files, either download them to your local computer via scp (you can use WinSCP or any other spc client program) from the Linux server, OR , import these files one-at-a-time into Galaxy using the tool [**SCPS_server_file_uploader**].
 
 
 
