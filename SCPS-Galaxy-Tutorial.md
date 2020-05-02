@@ -169,7 +169,7 @@ To make sure your wiff files are in your user directory, run [MSConvert] with "R
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/RvvwnI81F9uCzhW/download" width="750">
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/RvvwnI81F9uCzhW/download" width="200">
+<img src="https://cloudstor.aarnet.edu.au/plus/s/UCKeX8Lu0ix4Rhh/download" width="200">
 
 
 Once you see your wiff & wiff.scan files in the directory, let's do a one at a time conversion. Click on [MSConvert], selecting "Run in server, MOVE results to Galaxy (1 file at a time only)", leave the other selections to their default, then "Execute".
