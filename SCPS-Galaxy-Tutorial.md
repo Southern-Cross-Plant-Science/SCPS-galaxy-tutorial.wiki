@@ -167,7 +167,9 @@ The conversion of machine raw data (in SCPS, it's wiff + wiff.scan files) to sta
 In SCPS Galaxy, a Linux server runner tool is installed, which allows conversion of wiff files stored already in a registerd user's storage directory. You don't need to upload the wiff files via Galaxy, and importing back converted files are done one file at a time.  
 To make sure your wiff files are in your user directory, run [MSConvert] with "Run MSConvert in server, or just browse your data folder for wiff/wiff.scan files?" set to "Don't run, check data folder only".
 
+
 <img src="https://cloudstor.aarnet.edu.au/plus/s/RvvwnI81F9uCzhW/download" width="750">
+
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/UCKeX8Lu0ix4Rhh/download" width="200">
 
@@ -186,6 +188,10 @@ This process will take some time to finish. The resulting data output would be u
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/8CKuHpAOC0sc8wN/download" width="750">
 
+https://cloudstor.aarnet.edu.au/plus/s/WNUzA4ejFOMcbFz
+
+
+
 [MSConvert] also allows conversion of multiple wiff files as a batch process in the server. By keeping the converted files in the server, you can also do batch analysis of these files using [FragPipe] tool.  
 You can again check the Linux server for the presence of the multiple wiff files using [MSConvert] -> "Don't run, check data folder only", then run [MSConvert] again, choosing "Run in server, KEEP results there ...".  
 In this example, there are 2 wiff file set in the user directory.
@@ -197,11 +203,59 @@ In this example, there are 2 wiff file set in the user directory.
 Click "Execute" then the conversion happens in the server, and the resulting mzXML files will be left in the server.  
 *There is a tutorial later using multiple files mzXML files in [FragPipe]*
 
-<img src="/download" width="750">
+
+<img src="https://cloudstor.aarnet.edu.au/plus/s/Xpt4vaGqrFeVARd/download" width="400">
 
 
+2. MSFragger peptide identifier : mzXML to pepXML  
+Before using [MSFragger], prepare the protein database to use for peptide/protein discovery using [Philosopher_prepare_DB_proteomics] tool, using a pre-prepared multipeptide fasta file that you've compiled from prior knowledge, or through a [findgenebyterm] -> [getfastasequencebyID/region] session as demonstrated in USE CASE 1.  
 
-2. MSFragger peptide identifier : mzXML to pepXML
+https://cloudstor.aarnet.edu.au/plus/s/XGvZzb76Rocbl4N
+
+
+https://cloudstor.aarnet.edu.au/plus/s/aTSD5yanLUjS2hC
+
+
+Select the uploaded fasta file in "Select your multi-protein FASTA in history", choose the default settings for now, then "Execute".  
+The output would be the protein database with decoys and contaminants for use in [MSFragger].
+
+
+https://cloudstor.aarnet.edu.au/plus/s/Vqj2tSxBjGPQD5Z
+
+
+https://cloudstor.aarnet.edu.au/plus/s/265V9YkBC6gvf21
+
+
+Using [MSFragger] is pretty straight-forward. Just select the output from [MSConvert] for "Processed spectral file (mzML/mzXML) to identify proteins from", the output from [Philospher_prepare_DB_proteomics] for "Proteome database (pre-processed) to search against." then "Execute".  
+The output would be the rough peptide/protein identification file (pepXML) for further processing by the [Philopsopher pipeline] tool.
+
+
+[MSFragger] screenshot
+
 3. Philosopher pipeline : pepXML to protein.tsv, peptide.tsv, interact*.pep.xml
+
+
+[Philosopher_pipeline] screenshot
+
+
+Select the [MSFragger] output file as input for "MSFragger pepXML output for refinement of protein identification".
+
+ 
+Select the processed database output of [Philosopher_prepare_DB_proteomics] as input for  "Proteome database (pre-processed) to search against."  
+
 4. FragPipe: automating steps 2-3 in the SCPS server.
 
+To process multiple samples (multi wiffs) at a time, the [FragPipe] tool automates steps 2 and 3 as a batch process.  
+Unlike the step-wise analysis, [FragPipe] requires all input wiffs files to be on the server, and the final output files will be copied into Galaxy EXCEPT for the interact.<samples>.pep.xml.  
+
+[FragPipe] screenshot
+
+[FragPipe] is simple to use: first check if your mzXML files are in the Linux server by selecting "Don't run - check data folders only" for the "Run MSFragger-Philosopher Pipe in server, or just browse your data folder?".  
+Once you are certain the needed mzXML files are there, re-run [FragPipe] choosing "Run in server, KEEP interact.*.pep.xml results there ..." from "Run MSFragger-Philosopher Pipe in server, or just browse your data folder?".  
+Click on "Execute". This may take some time to finish especially with many samples to process.
+
+
+To use the interact.<samples>.pep.xml files, either download them to your local computer via scp to the Linux server, OR , import these files one-at-a-time into Galaxy using the tool [**SCPS_server_file_uploader**].
+
+
+[**SCPS_server_file_uploader**] screenshot.
