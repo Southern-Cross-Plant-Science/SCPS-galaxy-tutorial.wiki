@@ -210,7 +210,7 @@ Click "Execute" then the conversion happens in the server, and the resulting mzX
 
 
 2. **MSFragger** peptide identifier : mzXML to pepXML  
-Before using [**MSFragger**], prepare the protein database to use for peptide/protein discovery using [**Philosopher_prepare_DB_proteomics**] tool, using a pre-prepared multipeptide fasta file that you've compiled from prior knowledge, or through a Genomics [**Find-gene-by-terms**] -> [**Get FASTA sequences by ID/ID-region**] session as demonstrated in **USE CASE 1**.  
+Before using [**MSFragger**], prepare the protein database to use for peptide/protein discovery using [**Philosopher_prepare_DB_proteomics**] tool, using a pre-prepared multipeptide fasta file that you've compiled from prior knowledge, or through a Genomics [**Find-gene-by-terms**] -> [**Get FASTA sequences by ID/ID-region**] session as demonstrated in **USE CASE 1** [Use Case 1](https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/wiki/SCPS-Galaxy-Tutorial##Use Case 1).  
 
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/12eIMQgz9mvnrH1/download" width="750">
