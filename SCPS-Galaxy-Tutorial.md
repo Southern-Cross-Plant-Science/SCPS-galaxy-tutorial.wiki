@@ -162,7 +162,30 @@ wiff/scan file(s) --> **MSConvert** --> mzXML file(s) --> **MSFragger** --> pepX
 
 Tools:
 
-1. MSConvert: Convert raw wiff/scan files to mzXML
+1. MSConvert: Convert raw wiff/scan files to mzXML  
+The conversion of machine raw data (in SCPS, it's wiff + wiff.scan files) to standard interchangeable textual format (mzXML, mzML, or mgf) is carried out in MSConvert. You can do the conversion outside of Galaxy using [MSConvertGUI](http://proteowizard.sourceforge.net/download.html) in MS Windows. To do this outside Galaxy, download MSConvertGUI and follow the installation and use of the software.  
+In SCPS Galaxy, a Linux server runner tool is installed, which allows conversion of wiff files stored already in a registerd user's storage directory. You don't need to upload the wiff files via Galaxy, and importing back converted files are done one file at a time.  
+To make sure your wiff files are in your user directory, run [MSConvert] with "Run MSConvert in server, or just browse your data folder for wiff/wiff.scan files?" set to "Don't run, check data folder only".
+
+<img src="https://cloudstor.aarnet.edu.au/plus/s/RvvwnI81F9uCzhW/download" width="750">
+
+<img src="https://cloudstor.aarnet.edu.au/plus/s/RvvwnI81F9uCzhW/download" width="200">
+
+
+Once you see your wiff & wiff.scan files in the directory, let's do a one at a time conversion. Click on [MSConvert], selecting "Run in server, MOVE results to Galaxy (1 file at a time only)", leave the other selections to their default, then "Execute".
+
+
+<img src="https://cloudstor.aarnet.edu.au/plus/s/hShanAvu5ywFCUB/download" width="750">
+
+
+This process will take some time to finish. The resulting data output would be used by the next step, MSFragger.
+
+<img src="/download" width="750">
+
+[MSConvert] also allows conversion of multiple wiff files as a batch process in the server. By keeping the converted files in the server, you can also do batch analysis of these files using [FragPipe] tool.  
+You can again check the Linux server for the presence of the multiple wiff files using [MSConvert] -> "Don't run, check data folder only", then run [MSConvert] again, choosing "".  
+There is a tutorial later using multiple files mzXML files in [FragPipe]
+
 2. MSFragger peptide identifier : mzXML to pepXML
 3. Philosopher pipeline : pepXML to protein.tsv, peptide.tsv, interact*.pep.xml
 4. FragPipe: automating steps 2-3 in the SCPS server.
