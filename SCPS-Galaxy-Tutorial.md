@@ -180,11 +180,26 @@ Once you see your wiff & wiff.scan files in the directory, let's do a one at a t
 
 This process will take some time to finish. The resulting data output would be used by the next step, MSFragger.
 
-<img src="/download" width="750">
+
+<img src="https://cloudstor.aarnet.edu.au/plus/s/469kqCJlbRX2hP5/download" width="750">
+
+
+<img src="https://cloudstor.aarnet.edu.au/plus/s/8CKuHpAOC0sc8wN/download" width="750">
 
 [MSConvert] also allows conversion of multiple wiff files as a batch process in the server. By keeping the converted files in the server, you can also do batch analysis of these files using [FragPipe] tool.  
-You can again check the Linux server for the presence of the multiple wiff files using [MSConvert] -> "Don't run, check data folder only", then run [MSConvert] again, choosing "".  
-There is a tutorial later using multiple files mzXML files in [FragPipe]
+You can again check the Linux server for the presence of the multiple wiff files using [MSConvert] -> "Don't run, check data folder only", then run [MSConvert] again, choosing "Run in server, KEEP results there ...".  
+In this example, there are 2 wiff file set in the user directory.
+
+
+<img src="https://cloudstor.aarnet.edu.au/plus/s/z9eehfVUNrOZpgv/download" width="750">
+
+  
+Click "Execute" then the conversion happens in the server, and the resulting mzXML files will be left in the server.  
+*There is a tutorial later using multiple files mzXML files in [FragPipe]*
+
+<img src="/download" width="750">
+
+
 
 2. MSFragger peptide identifier : mzXML to pepXML
 3. Philosopher pipeline : pepXML to protein.tsv, peptide.tsv, interact*.pep.xml
