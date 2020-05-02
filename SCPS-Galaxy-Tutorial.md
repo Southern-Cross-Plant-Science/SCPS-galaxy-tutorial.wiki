@@ -213,6 +213,9 @@ Click "Execute" then the conversion happens in the server, and the resulting mzX
 Before using [**MSFragger**], prepare the protein database to use for peptide/protein discovery using [**Philosopher_prepare_DB_proteomics**] tool, using a pre-prepared multipeptide fasta file that you've compiled from prior knowledge, or through a Genomics [**Find-gene-by-terms**] -> [**Get FASTA sequences by ID/ID-region**] session as demonstrated in **USE CASE 1**.  
 
 
+<img src="https://cloudstor.aarnet.edu.au/plus/s/12eIMQgz9mvnrH1/download" width="750">
+
+
 <img src="https://cloudstor.aarnet.edu.au/plus/s/XGvZzb76Rocbl4N/download" width="750">
 
 
@@ -223,6 +226,7 @@ After the previous step, click on [**Philosopher_prepare_DB_proteomics**] and Se
 The output would be the protein database with decoys and contaminants for use in [**MSFragger**].
 
 
+
 <img src="https://cloudstor.aarnet.edu.au/plus/s/Vqj2tSxBjGPQD5Z/download" width="750">
 
 
@@ -230,7 +234,9 @@ The output would be the protein database with decoys and contaminants for use in
 <img src="https://cloudstor.aarnet.edu.au/plus/s/265V9YkBC6gvf21/download" width="750">
 
 
+
 Using [**MSFragger**] is pretty straight-forward: just select the output from [**MSConvert**] for "Processed spectral file (mzML/mzXML) to identify proteins from", the output from [**Philospher_prepare_DB_proteomics**] for "Proteome database (pre-processed) to search against." then "Execute".  
+
 
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/0A5ofWXL5VduIJK/download" width="750">
@@ -243,7 +249,9 @@ The output would be the rough peptide/protein identification file (pepXML) for f
 3. **Philosopher pipeline** : pepXML to protein.tsv, peptide.tsv, interact*.pep.xml
 
 
+
 <img src="https://cloudstor.aarnet.edu.au/plus/s/L9lb9R7h2kGjCfu/download" width="750">
+
 
 
 Click on the [**Philosopher_pipeline**] tool, select the [**MSFragger**] output file as input for "MSFragger pepXML output for refinement of protein identification".
@@ -253,7 +261,9 @@ Select the processed database output of [**Philosopher_prepare_DB_proteomics**] 
 The outputs will contain the detected peptides/proteins tables, the FDR scores, and the **interact.<sample>.pep.xml**, which is now ready for analysis in **Skyline**.  
 
 
+
 <img src="https://cloudstor.aarnet.edu.au/plus/s/h26LiDmwzMY3fz3/download" width="750">
+
 
 
 If you have multiple wiffs and you wish analyze them one at a time, just repeat the steps from [**MSConvert**] until [**Philosopher_pipe**].
@@ -267,21 +277,31 @@ Similar to the step-wise analysis, [**FragPipe**] requires all input wiffs files
 [**FragPipe**] is simple to use: first check if your mzXML files are in the Linux server by selecting "Don't run - check data folders only" for the "Run MSFragger-Philosopher Pipe in server, or just browse your data folder?".  
 
 
+
 <img src="https://cloudstor.aarnet.edu.au/plus/s/sfisg2BCitui3eM/download" width="750">
+
 
 
 Once you are certain the needed mzXML files are there, re-run [**FragPipe**] choosing "Run in server, KEEP interact.*.pep.xml results there ..." from "Run MSFragger-Philosopher Pipe in server, or just browse your data folder?".  
 
+
+
 <img src="https://cloudstor.aarnet.edu.au/plus/s/DsuJ8ZA9CHebpmH/download" width="750">
+
 
 
 Click on "Execute". This may take some time to finish especially with many samples to process.  
 There are 4 outputs in Galaxy that will be in the History pane: the FDR cutoff scores, the detected proteins fasta file, and 2 tab-separated text files for the detected peptides and proteins, with spectral counts and other parameters measured.
 
 
+
 <img src="https://cloudstor.aarnet.edu.au/plus/s/FS8sR8X3PkPGApe/download" width="750">
 
 
-To get/use the **interact.<samples>.pep.xml files**, either download them to your local computer via scp to the Linux server, OR , import these files one-at-a-time into Galaxy using the tool [**SCPS_server_file_uploader**].
+
+To get/use the **
+interact.<samples>.pep.xml files**, either download them to your local computer via scp to the Linux server, OR , import these files one-at-a-time into Galaxy using the tool [**SCPS_server_file_uploader**].
+
+
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/JH0lIqTVvZKZGKL/download" width="750">
