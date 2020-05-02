@@ -158,7 +158,7 @@ Proteomics analysis tutorial: from raw wiff scan files to discovered peptides/pr
 
 Analysis Flow:
 
-wiff/scan file(s) --> **MSConvert** --> mzXML file(s) --> **MSFragger** --> pepXML file(s) --> **Philosopher prepareDB / Philosopher peptideProphet / Philosopher proteinProphet** --> peptide/protein detected (tsv); Skyline-ready data (interact*.pep.xml)
+wiff/scan file(s) --> **MSConvert** --> mzXML file(s) --> **MSFragger** --> pepXML file(s) --> **Philosopher prepareDB / Philosopher peptideProphet / Philosopher proteinProphet** --> peptide/protein detected (tsv); Skyline-ready data (interact.*yoursamples*.pep.xml)
 
 Tools:
 
@@ -246,7 +246,7 @@ Using [**MSFragger**] is pretty straight-forward: just select the output from [*
 The output would be the rough peptide/protein identification file (pepXML) for further processing by the [**Philosopher_pipeline**] tool.
 
 
-3. **Philosopher pipeline** : pepXML to protein.tsv, peptide.tsv, interact*.pep.xml
+3. **Philosopher pipeline** : pepXML to protein.tsv, peptide.tsv, interact.*yoursample*.pep.xml
 
 
 
@@ -258,7 +258,7 @@ Click on the [**Philosopher_pipeline**] tool, select the [**MSFragger**] output 
  
 Select the processed database output of [**Philosopher_prepare_DB_proteomics**] as input for "Proteome database (pre-processed) to search against.". Click on "Execute".
 
-The outputs will contain the detected peptides/proteins tables, the FDR scores, and the **interact.<sample>.pep.xml**, which is now ready for analysis in **Skyline**.  
+The outputs will contain the detected peptides/proteins tables, the FDR scores, and the interact.*yoursample*.pep.xml, which is now ready for analysis in **Skyline**.  
 
 
 
@@ -271,8 +271,11 @@ If you have multiple wiffs and you wish analyze them one at a time, just repeat 
 
 4. **FragPipe**: automating steps 2-3 in the SCPS server.
 
-To process multiple samples (multi wiffs) at a time, the [**FragPipe**] tool automates steps 2 and 3 as a batch process.  
-Similar to the step-wise analysis, [**FragPipe**] requires all input wiffs files to be on the server, and the final output files will be copied into Galaxy EXCEPT for the **interact.<samples>.pep.xml**.  
+To process multiple samples (multi wiffs) at a time, the [**FragPipe**] tool automates steps 2 and 3 as a batch process. 
+
+For step 1, you can generate multiple mzXML files by batch using [**MSConvert**] in batch mode, having multiple wiff files as inputs, then keeping the converted mzXML files in the server.
+ 
+Similar to the step-wise analysis, [**FragPipe**] requires all input mzXML files to be on the server, and the final output files will be copied into Galaxy **EXCEPT** for the interact.*yoursample*.pep.xml.  
 
 [**FragPipe**] is simple to use: first check if your mzXML files are in the Linux server by selecting "Don't run - check data folders only" for the "Run MSFragger-Philosopher Pipe in server, or just browse your data folder?".  
 
@@ -282,7 +285,7 @@ Similar to the step-wise analysis, [**FragPipe**] requires all input wiffs files
 
 
 
-Once you are certain the needed mzXML files are there, re-run [**FragPipe**] choosing "Run in server, KEEP interact.*.pep.xml results there ..." from "Run MSFragger-Philosopher Pipe in server, or just browse your data folder?".  
+Once you are certain the needed mzXML files are there, re-run [**FragPipe**] choosing "Run in server, KEEP interact.*yoursamples*.pep.xml results there ..." from "Run MSFragger-Philosopher Pipe in server, or just browse your data folder?".  
 
 
 
