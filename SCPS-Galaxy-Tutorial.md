@@ -285,7 +285,7 @@ Similar to the step-wise analysis, [**FragPipe**] requires all input mzXML files
 
 
 
-Once you are certain the needed mzXML files are there, re-run [**FragPipe**] choosing "Run in server, KEEP interact.*yoursamples*.pep.xml results there ..." from "Run MSFragger-Philosopher Pipe in server, or just browse your data folder?".  
+Once you are certain the needed mzXML files are there, re-run [**FragPipe**] choosing "Run in server, KEEP interact.*.pep.xml results there ..." from "Run MSFragger-Philosopher Pipe in server, or just browse your data folder?".  
 
 
 
@@ -307,3 +307,9 @@ To get/use the interact.*yoursamples*.pep.xml files, either download them to you
 
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/JH0lIqTVvZKZGKL/download" width="750">
+
+
+<img src="https://cloudstor.aarnet.edu.au/plus/s/nJnKidRg9CEWkCz/download" width="750">
+
+
+### More Use Cases to come...
