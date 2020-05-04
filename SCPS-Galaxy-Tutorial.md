@@ -33,7 +33,7 @@ Main tools: consist of tools for analyses that are commonly used in SCPS (e.g. p
 <img src="https://cloudstor.aarnet.edu.au/plus/s/eMCgY4Uucgqz5Bb/download" width="200">
 
 
-The **proteomics tools** capture a published methodology for proteomics analyses using Open-source tools. 3 main steps are implemented:
+The **proteomics tools** is based on a published methodology [(Meyer 2019)](https://www.mdpi.com/2409-9279/2/1/8/htm) for proteomics analyses using Open-source tools. 3 main steps are implemented:
 1. convert raw machine outputs (wiff scans) to interchangeable data formats (mzXML, mzML, mgf), using [MSConvert](http://proteowizard.sourceforge.net/tools/msconvert.html).
 2. first pass identification of peptides and proteins using a known database, using [MSFragger](https://msfragger.nesvilab.org/).
 3. statistical refinement of the first-pass identification, ultimately leading to the final identified sets of proteins/peptides and the respective spectral counts, using [Philosopher](https://philosopher.nesvilab.org/).
