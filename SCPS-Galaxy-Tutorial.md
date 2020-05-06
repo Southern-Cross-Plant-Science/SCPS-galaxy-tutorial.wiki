@@ -49,6 +49,18 @@ The output from (3) could be further analysed using the MS-Windows-based [Skylin
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/jCRIraZYy5imE4X/download" width="200">
 
+## **GENERIC GALAXY USE**
+
+A typical Galaxy session would be the following:  
+1. Log-in (if not yet done). Request for an account if you have none yet.
+2. Upload data(set) to analyse using [**Get Data -> Upload File**] from [**Tools**] pane.  
+Inspect the uploaded data in the **History** pane by clicking on the data name or the *eye* icon.
+3. Select the tool you wish to use in [**Tools**] pane.
+4. Select the uploaded data set as input for your tool of choice (if needed) and the program parameters.
+5. Click **Execute**. Wait for the output of the tool in the **History** pane.
+
+That's it!
+
 
 ## **EXPLORE THE TOOLS!**
 
