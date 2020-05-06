@@ -247,7 +247,7 @@ The output would be the protein database with decoys and contaminants for use in
 
 
 
-Using [**MSFragger**] is pretty straight-forward: just select the output from [**MSConvert**] for "Processed spectral file (mzML/mzXML) to identify proteins from", the output from [**Philospher_prepare_DB_proteomics**] for "Proteome database (pre-processed) to search against." then "Execute".  
+Using [**MSFragger**] is pretty straight-forward: just select the output from [**MSConvert**] for "Processed spectral file (mzML/mzXML) to identify proteins from", the output from [**Philosopher_prepare_DB_proteomics**] for "Proteome database (pre-processed) to search against." then "Execute".  
 
 
 
