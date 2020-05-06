@@ -56,7 +56,7 @@ A typical Galaxy session would be the following:
 2. Upload data(set) to analyse using [**Get Data -> Upload File**] from [**Tools**] pane.  
 Inspect the uploaded data in the **History** pane by clicking on the data name or the *eye* icon.
 3. Select the tool you wish to use in [**Tools**] pane.
-4. Select the uploaded data set as input for your tool of choice (if needed) and the program parameters.
+4. Select the uploaded data set as input for your tool of choice (if needed) and the program parameters (if required).
 5. Click **Execute**. Wait for the output of the tool in the **History** pane.
 
 That's it!
@@ -81,14 +81,14 @@ Tools:
 
 Step-by-step:
 1. click on tools pane -> [**Find-gene-by-terms**]. 
-2. On the menu pane, select "Macadamia HAES 741 ..." from the "Which genome do you wish to search?" dropdown (it's pre-selected already anyway).
-3. On the menu pane "Search term" area, type "flowering", then click "Execute". 
+2. On the menu pane, select "*Macadamia HAES 741 ...*" from the "*Which genome do you wish to search?*" dropdown (it's pre-selected already anyway).
+3. On the menu pane "*Search term*" area, type "*flowering*", then click "*Execute*". 
 
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/2Qfqfcn5HzRzuVy/download" width="750">
 
 
-Galaxy will run the program and you can see in the history pane the progress of search. After it finishes running (the object in history pane turns GREEN). 
+Galaxy will run the program and you can see in the history pane the progress of search. After it finishes running (the object in history pane turns **GREEN**). 
 
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/q1eMlmNWjjyHIrM/download" width="750">
@@ -106,10 +106,10 @@ Clicking on the **EYE icon** gives a full view of the output in the Main pane.
 There are several columns in this output. The relevant info you need to extract the nucleotide sequences is the GENE ID, which is **Column 1**. This info will be used in the next tool.  
 *Note that the column where gene IDs are stored may vary from genome to genome*.
 
-4. Click on the tool pane -> [**Get FASTA sequences by ID/ID-region**]. the main menu will ask which data input it needs in "Select (gene)ID/region list". Choose the output from the previous step (#2 in the history pane).  
-Select Column: 1 for the gene ID column dropdown.  
-In the "Will you select a reference genome from your history or use a built-in genome database?" area, select "Use a built-in gene/peptide database". *NOTE: this database is internally built at SCPS.*  
-Choose "M. integrifolia HAES 741 v3 transcripts" in "Select reference database", then finally click "Execute"
+4. Click on the tool pane -> [**Get FASTA sequences by ID/ID-region**]. the main menu will ask which data input it needs in "*Select (gene)ID/region list*". Choose the output from the previous step (#2 in the history pane).  
+Select Column: 1 for the gene ID column dropdown. NOTE: the genome region/gene list file SHOULD BE tabular data type!.  
+In the "*Will you select a reference genome from your history or use a built-in genome database?*" area, select "*Use a built-in gene/peptide database*". **NOTE:** *this database is internally built at SCPS.*  
+Choose "*M. integrifolia HAES 741 v3 transcripts*" in "*Select reference database*", then finally click "*Execute*"
 
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/ul0CrevcwMuSb7L/download" width="750">
@@ -123,9 +123,9 @@ The tool will then extract the fasta sequences for each gene ID in column 1 and 
 
 5. To find primers for ONE of the output sequences, we will use [**Primer3_BASIC**] tool.  
 First, you need to copy one FASTA sequence first from the main pane view (select sequence + highlight, right-click Copy).  
-Then use the [**Get Data -> Upload File**] tool, select "Paste/Fetch data", and paste your sequence to the area.  
-You may wish to rename the file to something to remind you of this data (in the example, "sequence1").  
-Click "Start" and "Close", the upload will continue.
+Then use the [**Get Data -> Upload File**] tool, select "*Paste/Fetch data*", and paste your sequence to the area.  
+You may wish to rename the file to something to remind you of this data (in the example, "*sequence1*").  
+Click "*Start*" and "*Close*", the upload will continue.
 
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/DtrNn8SJYHztgQ5/download" width="750">
@@ -137,16 +137,16 @@ Once the file is in history pane, click on [**Primer3_BASIC**], and select the u
 <img src="https://cloudstor.aarnet.edu.au/plus/s/WX55agzBmnQFi3J/download" width="750">
 
 
-Use the default settings for now. Scroll down the menu, and click on "Execute". After running, check the output in the history pane.
+Use the default settings for now. Scroll down the menu, and click on "*Execute*". After running, check the output in the history pane.
 
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/h4QtiBxARRzW3RF/download" width="750">
 
 
-You can now see the top primer pair designed and the location in the target sequence. Inspect the entire output in the Main pane.
+You can now see the top primer pair designed and the location in the target sequence. Inspect the entire output in the MAIN pane.
 
 6. Primer pairs can optionally be validated for multiple hits in the target genome (if available) using [**primersearch_EMBOSS**].  
-Copy the primer pairs first from the main pane output into the paste are of the [**Get Data -> Upload File**] tool, then edit in-place to reformat to the same as shown in the figure.  
+Copy the primer pairs first from the main pane output into the paste are of the [**Get Data -> Upload File**] tool, then edit in-place to reformat to the same as shown in the figure. Use multiple spaces as separators.  
 After upload, use this file as input data for [**primersearch_EMBOSS**].
 
 
@@ -159,7 +159,7 @@ We have the macadamia genome database, which we'll use to search the primer pair
 <img src="https://cloudstor.aarnet.edu.au/plus/s/JEFE9clTKSEeQcc/download" width="750">
 
 
-After executing the tool, view the output in the Main pane. You can see that in this example, the top primer pair hits only ONE position in the genome, hence it's unique.
+After executing the tool, view the output in the MAIN pane. You can see that in this example, the top primer pair hits only **ONE position** in the genome, hence it's unique.
 
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/nmOQvdkCKf4XYZi/download" width="750">
@@ -170,16 +170,16 @@ Proteomics analysis tutorial: from raw wiff scan files to discovered peptides/pr
 
 Analysis Flow:
 
-wiff/scan file(s) --> **MSConvert** --> mzXML file(s) --> **MSFragger** --> pepXML file(s) --> **Philosopher prepareDB / Philosopher peptideProphet / Philosopher proteinProphet** --> peptide/protein detected (tsv); Skyline-ready data (interact.*yoursamples*.pep.xml)
+wiff/scan file(s) --> **MSConvert** --> mzXML file(s) --> **MSFragger** --> pepXML file(s) --> **Philosopher prepareDB / Philosopher peptideProphet / Philosopher proteinProphet** --> peptide/protein detected (tsv); **Skyline**-ready data (interact.*yoursamples*.pep.xml)
 
 Tools:
 
 1. **MSConvert**: Convert raw wiff/scan files to mzXML
 
-The conversion of machine raw data (in SCPS, it's wiff + wiff.scan files) to standard interchangeable textual format (mzXML, mzML, or mgf) is carried out in MSConvert. You can do the conversion outside of Galaxy using [MSConvertGUI](http://proteowizard.sourceforge.net/download.html) in MS Windows. To do this outside Galaxy, download MSConvertGUI and follow the installation and use of the software.
+The conversion of machine raw data (in SCPS, it's *wiff + wiff.scan* files) to standard interchangeable textual format (mzXML, mzML, or mgf) is carried out in MSConvert. You can do the conversion outside of Galaxy using [**MSConvertGUI**](http://proteowizard.sourceforge.net/download.html) in MS Windows. To do this outside Galaxy, download MSConvertGUI and follow the installation and use of the software.
 
-In SCPS Galaxy, a Linux server runner tool is installed, which allows conversion of wiff files stored already in a registerd user's storage directory. You don't need to upload the wiff files via Galaxy, and importing back converted files are done one file at a time.  
-To make sure your wiff files are in your user directory, run [**MSConvert**] with "Run MSConvert in server, or just browse your data folder for wiff/wiff.scan files?" set to "Don't run, check data folder only".
+In SCPS Galaxy, [**MSConvert**], a Linux server runner tool, is installed, which allows conversion of wiff files stored already in a registerd user's storage directory. You don't need to upload the wiff files via Galaxy, and importing back converted files into Galaxy is done one file at a time.  
+To make sure your wiff files are in your user directory, run [**MSConvert**] with "Run MSConvert in server, or just browse your data folder for wiff/wiff.scan files?*" set to "*Don't run, check data folder only*", then "*Execute*".
 
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/RvvwnI81F9uCzhW/download" width="750">
@@ -188,7 +188,7 @@ To make sure your wiff files are in your user directory, run [**MSConvert**] wit
 <img src="https://cloudstor.aarnet.edu.au/plus/s/UCKeX8Lu0ix4Rhh/download" width="200">
 
 
-Once you see your wiff & wiff.scan files in the directory, let's do a one at a time conversion. Click on [**MSConvert**], selecting "Run in server, MOVE results to Galaxy (1 file at a time only)", leave the other selections to their default, then "Execute".
+Once you see your wiff & wiff.scan files in the directory, let's do a one-at-a-time conversion plus import to Galaxy. Click on [**MSConvert**], selecting "*Run in server, MOVE results to Galaxy (1 file at a time only)*", leave the other selections to their default, then "*Execute*".
 
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/hShanAvu5ywFCUB/download" width="750">
@@ -206,14 +206,14 @@ This process will take some time to finish. The resulting mzXML output would be 
 
 [**MSConvert**] also allows conversion of multiple wiff files as a batch process in the server. By keeping the converted files in the server, you can also do batch analysis of these files using [**FragPipe**] tool.
 
-You can again check the Linux server for the presence of the multiple wiff files using [**MSConvert**] -> "Don't run, check data folder only", then run [**MSConvert**] again, choosing "Run in server, KEEP results there ...".  
+You can again check the Linux server for the presence of the multiple wiff files using [**MSConvert**] -> "*Don't run, check data folder only*". After validating multiple wiffs, run [**MSConvert**] again, choosing "*Run in server, KEEP results there ...*".  
 In this example, there are 2 wiff file set in the user directory.
 
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/z9eehfVUNrOZpgv/download" width="750">
 
   
-Click "Execute" then the conversion happens in the server, and the resulting mzXML files will be left in the server.  
+Click "*Execute*" then the conversion happens in the server, and the resulting mzXML files will be left in the server.  
 *There is a tutorial later using multiple files mzXML files in [**FragPipe**]*
 
 
@@ -234,7 +234,7 @@ Before using [**MSFragger**], prepare the protein database to use for peptide/pr
 <img src="https://cloudstor.aarnet.edu.au/plus/s/aTSD5yanLUjS2hC/download" width="750">
 
 
-After the previous step, click on [**Philosopher_prepare_DB_proteomics**] and Select the prepare or uploaded protein fasta file in "Select your multi-protein FASTA in history", choose the default settings for now, then "Execute".  
+After the previous step, click on [**Philosopher_prepare_DB_proteomics**] and select the prepared or uploaded protein fasta file in "*Select your multi-protein FASTA in history*", choose the default settings for now, then "*Execute*".  
 The output would be the protein database with decoys and contaminants for use in [**MSFragger**].
 
 
@@ -247,7 +247,7 @@ The output would be the protein database with decoys and contaminants for use in
 
 
 
-Using [**MSFragger**] is pretty straight-forward: just select the output from [**MSConvert**] for "Processed spectral file (mzML/mzXML) to identify proteins from", the output from [**Philosopher_prepare_DB_proteomics**] for "Proteome database (pre-processed) to search against." then "Execute".  
+Using [**MSFragger**] is pretty straight-forward: just select the output from [**MSConvert**] for "*Processed spectral file (mzML/mzXML) to identify proteins from*", the output from [**Philosopher_prepare_DB_proteomics**] for "*Proteome database (pre-processed) to search against.*" then "*Execute*".  
 
 
 
@@ -255,7 +255,7 @@ Using [**MSFragger**] is pretty straight-forward: just select the output from [*
 
 
 
-The output would be the rough peptide/protein identification file (pepXML) for further processing by the [**Philosopher_pipeline**] tool.
+The output would be the rough peptide/protein identification file (**pepXML**) for further processing by the [**Philosopher_pipeline**] tool.
 
 
 3. **Philosopher pipeline** : pepXML to protein.tsv, peptide.tsv, interact.*yoursample*.pep.xml
@@ -266,9 +266,9 @@ The output would be the rough peptide/protein identification file (pepXML) for f
 
 
 
-Click on the [**Philosopher_pipeline**] tool, select the [**MSFragger**] output file as input for "MSFragger pepXML output for refinement of protein identification".
+Click on the [**Philosopher_pipeline**] tool, select the [**MSFragger**] output file as input for "*MSFragger pepXML output for refinement of protein identification*".
  
-Select the processed database output of [**Philosopher_prepare_DB_proteomics**] as input for "Proteome database (pre-processed) to search against.". Click on "Execute".
+Select the processed database output of [**Philosopher_prepare_DB_proteomics**] as input for "*Proteome database (pre-processed) to search against.*". Click on "*Execute*".
 
 The outputs will contain the detected peptides/proteins tables, the FDR scores, and the interact.*yoursample*.pep.xml, which is now ready for analysis in **Skyline**.  
 
@@ -287,9 +287,9 @@ To process multiple samples (multi wiffs) at a time, the [**FragPipe**] tool aut
 
 For step 1, you can generate multiple mzXML files by batch using [**MSConvert**] in batch mode, having multiple wiff files as inputs, then keeping the converted mzXML files in the server.
  
-Similar to the step-wise analysis, [**FragPipe**] requires all input mzXML files to be on the server, and the final output files will be copied into Galaxy **EXCEPT** for the interact.*yoursample*.pep.xml.  
+Similar to the step-wise analysis, [**FragPipe**] requires all input mzXML files to be on the server, and the final output files will be copied into Galaxy **EXCEPT** for the per-sample "interact.*yoursample*.pep.xml".  
 
-[**FragPipe**] is simple to use: first check if your mzXML files are in the Linux server by selecting "Don't run - check data folders only" for the "Run MSFragger-Philosopher Pipe in server, or just browse your data folder?".  
+[**FragPipe**] is simple to use: first check if your mzXML files are in the Linux server by selecting "*Don't run - check data folders only*" for the "*Run MSFragger-Philosopher Pipe in server, or just browse your data folder?*".
 
 
 
@@ -297,7 +297,7 @@ Similar to the step-wise analysis, [**FragPipe**] requires all input mzXML files
 
 
 
-Once you are certain the needed mzXML files are there, re-run [**FragPipe**] choosing "Run in server, KEEP interact.*.pep.xml results there ..." from "Run MSFragger-Philosopher Pipe in server, or just browse your data folder?".  
+Once you are certain the needed mzXML files are there, re-run [**FragPipe**] choosing "*Run in server, KEEP interact.*.pep.xml results there ...*" from "*Run MSFragger-Philosopher Pipe in server, or just browse your data folder?*".
 
 
 
@@ -305,8 +305,11 @@ Once you are certain the needed mzXML files are there, re-run [**FragPipe**] cho
 
 
 
-Click on "Execute". This may take some time to finish especially with many samples to process.  
-There are 4 outputs in Galaxy that will be in the History pane: the FDR cutoff scores, the detected proteins fasta file, and 2 tab-separated text files for the detected peptides and proteins, with spectral counts and other parameters measured.
+Click on "*Execute*". This may take some time to finish especially if there are many samples to process.  
+There are 4 outputs from [**FragPipe**] that will be in the History pane:  
+- the FDR cutoff scores,  
+- the detected proteins fasta file, and  
+- 2 tab-separated text files for the detected peptides and proteins, with spectral counts and other parameters measured.
 
 
 
@@ -314,7 +317,7 @@ There are 4 outputs in Galaxy that will be in the History pane: the FDR cutoff s
 
 
 
-To get/use the interact.*yoursamples*.pep.xml files, either download them to your local computer via scp (you can use WinSCP or any other spc client program) from the Linux server, OR , import these files one-at-a-time into Galaxy using the tool [**SCPS_server_file_uploader**].
+To get/use the "interact.*yoursamples*.pep.xml" files, either download them to your local computer via **scp** (you can use WinSCP or any other scp client program) from the Linux server, OR , import these files one-at-a-time into Galaxy using the tool [**SCPS_server_file_uploader**].
 
 
 
