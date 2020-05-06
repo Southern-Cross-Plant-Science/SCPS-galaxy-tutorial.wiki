@@ -96,6 +96,7 @@ Galaxy will run the program and you can see in the history pane the progress of 
 
 
 You can click on the output object to view the content of the output.  
+In this example you can see 19 genes annotated for flowering or are flowering-related.  
 Clicking on the **name of the output** object gives a preview of the output in the history pane.  
 Clicking on the **EYE icon** gives a full view of the output in the Main pane.
 
