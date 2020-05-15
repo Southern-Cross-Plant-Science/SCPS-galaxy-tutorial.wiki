@@ -102,14 +102,14 @@ Clicking on the **name of the output** object gives a preview of the output in t
 Clicking on the **EYE icon** gives a full view of the output in the Main pane.
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/IFOLjwoFOPDWIkQ/download" width="750">
+<img src="https://cloudstor.aarnet.edu.au/plus/s/dyJIYzAtXZhXkvO/download" width="750">
 
 
-There are several columns in this output. The relevant info you need to extract the nucleotide sequences is the GENE ID, which is **Column 1**. This info will be used in the next tool.  
+There are several columns in this output. The relevant info you need to extract the nucleotide sequences is the GENE ID, which is **Column 5**. This info will be used in the next tool.  
 *Note that the column where gene IDs are stored may vary from genome to genome*.
 
 4. Click on the tool pane -> [**Get FASTA sequences by ID/ID-region**]. the main menu will ask which data input it needs in "*Select (gene)ID/region list*". Choose the output from the previous step (#2 in the history pane).  
-Select Column: 1 for the gene ID column dropdown. NOTE: the genome region/gene list file SHOULD BE tabular data type!.  
+Select Column: 5 for the gene ID column dropdown. NOTE: the genome region/gene list file SHOULD BE tabular data type!.  
 In the "*Will you select a reference genome from your history or use a built-in genome database?*" area, select "*Use a built-in gene/peptide database*". **NOTE:** *this database is internally built at SCPS.*  
 Choose "*M. integrifolia HAES 741 v3 transcripts*" in "*Select reference database*", then finally click "*Execute*"
 
@@ -117,7 +117,7 @@ Choose "*M. integrifolia HAES 741 v3 transcripts*" in "*Select reference databas
 <img src="https://cloudstor.aarnet.edu.au/plus/s/ul0CrevcwMuSb7L/download" width="750">
 
 
-The tool will then extract the fasta sequences for each gene ID in column 1 and place it on the history pane as output.  After execution, you can view the output in main pane as before.
+The tool will then extract the fasta sequences for each gene ID in column 5 and place it on the history pane as output.  After execution, you can view the output in main pane as before.
 
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/1opD7ul0RAhbFdF/download" width="750">
