@@ -114,7 +114,7 @@ In the "*Will you select a reference genome from your history or use a built-in 
 Choose "*M. integrifolia HAES 741 v3 transcripts*" in "*Select reference database*", then finally click "*Execute*"
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/ul0CrevcwMuSb7L/download" width="750">
+<img src="https://cloudstor.aarnet.edu.au/plus/s/fck0i9W6c9RKNL9/download" width="750">
 
 
 The tool will then extract the fasta sequences for each gene ID in column 5 and place it on the history pane as output.  After execution, you can view the output in main pane as before.
