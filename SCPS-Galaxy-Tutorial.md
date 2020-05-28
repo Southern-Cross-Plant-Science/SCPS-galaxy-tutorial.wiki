@@ -86,7 +86,7 @@ Step-by-step:
 3. On the menu pane "*Search term*" area, type "*flowering*", then click "*Execute*". 
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/2Qfqfcn5HzRzuVy/download" width="750">
+<img src="https://cloudstor.aarnet.edu.au/plus/s/ccJSIKvFv8fQzLH/download" width="750">
 
 
 Galaxy will run the program and you can see in the history pane the progress of search. After it finishes running (the object in history pane turns **GREEN**). 
