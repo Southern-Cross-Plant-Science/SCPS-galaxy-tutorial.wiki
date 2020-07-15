@@ -201,26 +201,39 @@ In SCPS Galaxy, [**MSConvert**], a Linux server runner tool, is installed, which
 To make sure your wiff files are in your user directory, run [**MSConvert**] with "Run MSConvert in server, or just browse your data folder for wiff/wiff.scan files?*" set to "*Don't run, check data folder only*", then "*Execute*".
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/RvvwnI81F9uCzhW/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/RvvwnI81F9uCzhW/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_msconver-dirOnly.png" width="750">
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/UCKeX8Lu0ix4Rhh/download" width="200">
+
+
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_msconver-wiffList.png" width="200">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/UCKeX8Lu0ix4Rhh/download" width="200"> -->
 
 
 Once you see your wiff & wiff.scan files in the directory, let's do a one-at-a-time conversion plus import to Galaxy. Click on [**MSConvert**], selecting "*Run in server, MOVE results to Galaxy (1 file at a time only)*", leave the other selections to their default, then "*Execute*".
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/hShanAvu5ywFCUB/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/hShanAvu5ywFCUB/download" width="750">-->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_msconver-1aTime.png" width="750">
 
 
 This process will take some time to finish. The resulting mzXML output would be used by the next step, **MSFragger**.
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/469kqCJlbRX2hP5/download" width="750">
+<!--<img src="https://cloudstor.aarnet.edu.au/plus/s/469kqCJlbRX2hP5/download" width="750">-->
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/8CKuHpAOC0sc8wN/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/8CKuHpAOC0sc8wN/download" width="750"> -->
 
+
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_msconver-1aTime-result1.png" width="750">
+
+
+Viewed in main pane...
+
+
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_msconver-1aTime-result2.png" width="750">
 
 
 [**MSConvert**] also allows conversion of multiple wiff files as a batch process in the server. By keeping the converted files in the server, you can also do batch analysis of these files using [**FragPipe**] tool.
@@ -231,7 +244,7 @@ In this example, there are 2 wiff file set in the user directory.
 
 <img src="https://cloudstor.aarnet.edu.au/plus/s/z9eehfVUNrOZpgv/download" width="750">
 
-  
+
 Click "*Execute*" then the conversion happens in the server, and the resulting mzXML files will be left in the server.  
 *There is a tutorial later using multiple files mzXML files in [**FragPipe**]*
 
