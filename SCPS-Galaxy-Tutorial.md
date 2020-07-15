@@ -346,7 +346,7 @@ Similar to the step-wise analysis, [**FragPipe**] requires all input mzXML files
 
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/sfisg2BCitui3eM/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/sfisg2BCitui3eM/download" width="750"> -->
 <img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_fragpipe_menu_dirOnly.png" width="750">
 
 
@@ -355,7 +355,7 @@ Once you are certain the needed mzXML files are there, re-run [**FragPipe**] cho
 
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/DsuJ8ZA9CHebpmH/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/DsuJ8ZA9CHebpmH/download" width="750"> -->
 <img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_fragpipe_menu_runServer.png" width="750">
 
 
@@ -367,7 +367,7 @@ There are 4 outputs from [**FragPipe**] that will be in the History pane:
 
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/FS8sR8X3PkPGApe/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/FS8sR8X3PkPGApe/download" width="750"> -->
 <img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_fragpipe_output.png" width="750">
 
 
@@ -378,14 +378,14 @@ To get/use the "interact.*yoursamples*.pep.xml" files, either download them to y
 List files in your server directory...
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/JH0lIqTVvZKZGKL/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/JH0lIqTVvZKZGKL/download" width="750"> -->
 <img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_import-to-galaxy.png" width="750">
 
 
 Move a file ...
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/nJnKidRg9CEWkCz/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/nJnKidRg9CEWkCz/download" width="750"> -->
 <img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_import-to-galaxy2.png" width="750">
 
 
