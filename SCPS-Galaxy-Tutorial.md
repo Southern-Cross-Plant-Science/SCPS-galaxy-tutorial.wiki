@@ -120,13 +120,18 @@ In the "*Will you select a reference genome from your history or use a built-in 
 Choose "*M. integrifolia HAES 741 v3 transcripts*" in "*Select reference database*", then finally click "*Execute*"
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/fck0i9W6c9RKNL9/download" width="750">
+
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/fck0i9W6c9RKNL9/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/blob/master/usecase1_getFasta2.png" width="750">
+
+
 
 
 The tool will then extract the fasta sequences for each gene ID in column 5 and place it on the history pane as output.  After execution, you can view the output in main pane as before.
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/1opD7ul0RAhbFdF/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/1opD7ul0RAhbFdF/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/blob/master/usecase1_getFasta-output.png" width="750">
 
 
 5. To find primers for ONE of the output sequences, we will use [**Primer3_BASIC**] tool.  
@@ -136,19 +141,22 @@ You may wish to rename the file to something to remind you of this data (in the 
 Click "*Start*" and "*Close*", the upload will continue.
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/DtrNn8SJYHztgQ5/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/DtrNn8SJYHztgQ5/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/blob/master/usecase1_primer3_upload.png" width="750">
 
 
 Once the file is in history pane, click on [**Primer3_BASIC**], and select the uploaded sequence as input file.
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/WX55agzBmnQFi3J/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/WX55agzBmnQFi3J/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/usecase1_primer3_menu.png" width="750">
 
 
 Use the default settings for now. Scroll down the menu, and click on "*Execute*". After running, check the output in the history pane.
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/h4QtiBxARRzW3RF/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/h4QtiBxARRzW3RF/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/usecase1_primer3_output.png" width="750">
 
 
 You can now see the top primer pair designed and the location in the target sequence. Inspect the entire output in the MAIN pane.
@@ -158,19 +166,22 @@ Copy the primer pairs first from the main pane output into the paste are of the 
 After upload, use this file as input data for [**primersearch_EMBOSS**].
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/67GdeBxKf9Ipmcv/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/67GdeBxKf9Ipmcv/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/usecase1_primersearch_input.png" width="750">
 
 
 We have the macadamia genome database, which we'll use to search the primer pair against.
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/JEFE9clTKSEeQcc/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/JEFE9clTKSEeQcc/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/usecase1_primersearch_menu.png" width="750">
 
 
 After executing the tool, view the output in the MAIN pane. You can see that in this example, the top primer pair hits only **ONE position** in the genome, hence it's unique.
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/nmOQvdkCKf4XYZi/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/nmOQvdkCKf4XYZi/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/usecase1_primersearch_output.png" width="750">
 
 
 ### Use case 2
