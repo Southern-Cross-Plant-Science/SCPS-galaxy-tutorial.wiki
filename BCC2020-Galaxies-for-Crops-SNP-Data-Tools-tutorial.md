@@ -1,1 +1,0 @@
-# TUTORIAL : SNP Data Tools
