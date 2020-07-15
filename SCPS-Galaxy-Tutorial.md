@@ -71,7 +71,8 @@ Click on each tool to see the Menu of each tool, and be acquainted with the func
 Each tool could be used on their own, or as part of an analysis workflow.  
 The **Decypher Tera-blastP** interface tool is shown below as an example. It's fairly intuitive to use.  
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/S51WanwVbvfbRn2/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/S51WanwVbvfbRn2/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/blob/master/scps_gxy_decypherTBP.png" width="750">
 
 
 ## USE CASES
@@ -88,13 +89,15 @@ Step-by-step:
 3. On the menu pane "*Search term*" area, type "*flowering*", then click "*Execute*". 
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/ccJSIKvFv8fQzLH/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/ccJSIKvFv8fQzLH/download" width="750">-->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/blob/master/usecase1_findgene_2.png" width="750">
 
 
 Galaxy will run the program and you can see in the history pane the progress of search. After it finishes running (the object in history pane turns **GREEN**). 
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/q1eMlmNWjjyHIrM/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/q1eMlmNWjjyHIrM/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/blob/master/usecase1_findgene-finished.png" width="750">
 
 
 
@@ -104,7 +107,8 @@ Clicking on the **name of the output** object gives a preview of the output in t
 Clicking on the **EYE icon** gives a full view of the output in the Main pane.
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/dyJIYzAtXZhXkvO/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/dyJIYzAtXZhXkvO/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/blob/master/usecase1_findgene-viewOutput2.png" width="750">
 
 
 There are several columns in this output. The relevant info you need to extract the nucleotide sequences is the GENE ID, which is **Column 5**. This info will be used in the next tool.  
