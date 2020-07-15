@@ -242,14 +242,16 @@ You can again check the Linux server for the presence of the multiple wiff files
 In this example, there are 2 wiff file set in the user directory.
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/z9eehfVUNrOZpgv/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/z9eehfVUNrOZpgv/download" width="750">-->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_msconver-multiAtATime-menu.png" width="750">
 
 
 Click "*Execute*" then the conversion happens in the server, and the resulting mzXML files will be left in the server.  
 *There is a tutorial later using multiple files mzXML files in [**FragPipe**]*
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/Xpt4vaGqrFeVARd/download" width="400">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/Xpt4vaGqrFeVARd/download" width="400"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_msconver-multiAtATime-output.png" width="400">
 
 
 
@@ -257,13 +259,25 @@ Click "*Execute*" then the conversion happens in the server, and the resulting m
 Before using [**MSFragger**], prepare the protein database to use for peptide/protein discovery using [**Philosopher_prepare_DB_proteomics**] tool, using a pre-prepared multipeptide fasta file that you've compiled from prior knowledge, or through a Genomics [**Find-gene-by-terms**] -> [**Get FASTA sequences by ID/ID-region**] session as demonstrated in [**USE CASE 1**](#use-case-1).  
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/12eIMQgz9mvnrH1/download" width="750">
+Find gene by term:flowering
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/XGvZzb76Rocbl4N/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/12eIMQgz9mvnrH1/download" width="750">-->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/usecase1_findgene_2.png" width="750">
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/aTSD5yanLUjS2hC/download" width="750">
+Get FASTA , using previous output
+
+
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/XGvZzb76Rocbl4N/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_findgene-getsequence_db_prep.png" width="750">
+
+
+Examining the output ...
+
+
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/aTSD5yanLUjS2hC/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_findgene-getsequence_db_prep2.png" width="750">
 
 
 After the previous step, click on [**Philosopher_prepare_DB_proteomics**] and select the prepared or uploaded protein fasta file in "*Select your multi-protein FASTA in history*", choose the default settings for now, then "*Execute*".  
@@ -271,11 +285,16 @@ The output would be the protein database with decoys and contaminants for use in
 
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/Vqj2tSxBjGPQD5Z/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/Vqj2tSxBjGPQD5Z/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_philo_prepareDB.png" width="750">
 
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/265V9YkBC6gvf21/download" width="750">
+Output:
+
+
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/265V9YkBC6gvf21/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_philo_prepareDB_out.png<img src="
 
 
 
@@ -283,7 +302,8 @@ Using [**MSFragger**] is pretty straight-forward: just select the output from [*
 
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/0A5ofWXL5VduIJK/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/0A5ofWXL5VduIJK/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_msfragger_menu.png" width="750">
 
 
 
@@ -294,7 +314,8 @@ The output would be the rough peptide/protein identification file (**pepXML**) f
 
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/L9lb9R7h2kGjCfu/download" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/L9lb9R7h2kGjCfu/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_philo_pipe_menu.png" width="750">
 
 
 
@@ -306,8 +327,8 @@ The outputs will contain the detected peptides/proteins tables, the FDR scores, 
 
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/h26LiDmwzMY3fz3/download" width="750">
-
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/h26LiDmwzMY3fz3/download" width="750"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_philo_pipe_out.png" width="750">
 
 
 If you have multiple wiffs and you wish analyze them one at a time, just repeat the steps from [**MSConvert**] until [**Philosopher_pipe**].
