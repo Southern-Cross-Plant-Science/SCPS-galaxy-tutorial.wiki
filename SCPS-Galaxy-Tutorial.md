@@ -12,16 +12,16 @@ Learn about Galaxy and how to use it from these public resources.
 
 **SCPS Galaxy home page**
 
-
-<img src="https://cloudstor.aarnet.edu.au/plus/s/K75sRXoZ9A7fOgG/download" width="750">
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/blob/master/scps_galaxy_home-2.png" width="750">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/K75sRXoZ9A7fOgG/download" width="750"> -->
 
 
 Main tools: consist of tools for analyses that are commonly used in SCPS (e.g. primer design and validation, enrichment analysis, sequence database search), and can access internally maintained information (e.g. pre-published genomes, custom annotations) and servers (e.g. Decypher with SCPS databases installed, Linux file server).
 
 **SCPS Galaxy main tools**
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/RBw1YKJhu6uCOAd/download" width="200">
-
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/RBw1YKJhu6uCOAd/download" width="200"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/blob/master/scps_gxy_main_tools-2.png" width="200">
 
 **Genomics tools** is a collection of utilities to search and retrieve information/data from SCPS focus genomes. For a genome of interest, you can:
 1. view genome-wide annotation (if done already) of genomes
@@ -30,8 +30,8 @@ Main tools: consist of tools for analyses that are commonly used in SCPS (e.g. p
 4. find genes of your interest via a free-text search
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/eMCgY4Uucgqz5Bb/download" width="200">
-
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/eMCgY4Uucgqz5Bb/download" width="200"> -->
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/blob/master/scps_gxy_genomics.png" width="200">
 
 The **proteomics tools** is based on a published methodology [(Meyer 2019)](https://www.mdpi.com/2409-9279/2/1/8/htm) for proteomics analyses using Open-source tools. 3 main steps are implemented:
 1. convert raw machine outputs (wiff scans) to interchangeable data formats (mzXML, mzML, mgf), using [MSConvert](http://proteowizard.sourceforge.net/tools/msconvert.html).
@@ -42,13 +42,15 @@ Proteomics analyses could be done per-sample, or as a multisample batch process 
 The output from (3) could be further analysed using the MS-Windows-based [Skyline](https://skyline.ms/project/home/software/Skyline/begin.view) suite.
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/9j97kdoopcKmEYK/download" width="200">
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/blob/master/scps_gxy_proteomics.png" width="200">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/9j97kdoopcKmEYK/download" width="200"> -->
 
 
 **SSR Discovery** implements a published [SSR discovery](http://net.imbe.fr/~emeglecz/qdd.html) pipeline, useful in many genetics applications.
 
 
-<img src="https://cloudstor.aarnet.edu.au/plus/s/jCRIraZYy5imE4X/download" width="200">
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/blob/master/scps_gxy_ssr_discov.png" width="200">
+<!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/jCRIraZYy5imE4X/download" width="200"> -->
 
 ## **GENERIC GALAXY USE**
 
