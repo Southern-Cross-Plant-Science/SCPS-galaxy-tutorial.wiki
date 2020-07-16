@@ -75,6 +75,8 @@ The **Decypher Tera-blastP** interface tool is shown below as an example. It's f
 <img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/blob/master/scps_gxy_decypherTBP.png" width="750">
 
 
+***
+
 ## USE CASES
 ### Use case 1
 You wish to find candidate genes for *flowering* in macadamia, and design gene-based primers for these genes.
@@ -170,19 +172,21 @@ After upload, use this file as input data for [**primersearch_EMBOSS**].
 <img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/usecase1_primersearch_input.png" width="750">
 
 
-We have the macadamia genome database, which we'll use to search the primer pair against.
+We have the macadamia genome database, which we'll use to search the primer pair against.  
 
 
 <!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/JEFE9clTKSEeQcc/download" width="750"> -->
 <img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/usecase1_primersearch_menu.png" width="750">
 
 
-After executing the tool, view the output in the MAIN pane. You can see that in this example, the top primer pair hits only **ONE position** in the genome, hence it's unique.
+After executing the tool, view the output in the MAIN pane. You can see that in this example, the top primer pair hits only **ONE position** in the genome, hence it's unique.  
 
 
 <!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/nmOQvdkCKf4XYZi/download" width="750"> -->
 <img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/usecase1_primersearch_output.png" width="750">
 
+
+***
 
 ### Use case 2
 Proteomics analysis tutorial: from raw wiff scan files to discovered peptides/proteins.
@@ -294,7 +298,7 @@ Output:
 
 
 <!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/265V9YkBC6gvf21/download" width="750"> -->
-<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_philo_prepareDB_out.png<img src="
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/raw/master/uc2_philo_prepareDB_out.png" width="750">
 
 
 
