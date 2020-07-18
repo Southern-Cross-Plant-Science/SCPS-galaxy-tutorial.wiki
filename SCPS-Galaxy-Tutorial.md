@@ -323,7 +323,7 @@ In this example, there are 2 wiff file set in the user directory.
 
 
 Click "*Execute*" then the conversion happens in the server, and the resulting mzXML files will be left in the server.  
-*There is a tutorial later using multiple files mzXML files in [**FragPipe**]*  
+:information_source: *There is a tutorial later using multiple files mzXML files in [**FragPipe**]*  
 <br/>
 
 
@@ -486,7 +486,7 @@ There are 4 outputs from [**FragPipe**] that will be in the History pane:
 
 
 
-To get/use the "interact.*yoursamples*.pep.xml" files, either download them to your local computer via **scp** (you can use WinSCP or any other scp client program) from the Linux server, OR , import these files one-at-a-time into Galaxy using the tool [**SCPS_server_file_uploader**].  
+:information_source: To get/use the "interact.*yoursamples*.pep.xml" files, either download them to your local computer via **scp** (you can use WinSCP or any other scp client program) from the Linux server, OR , import these files one-at-a-time into Galaxy using the tool [**SCPS_server_file_uploader**].  
 <br/>
 
 
