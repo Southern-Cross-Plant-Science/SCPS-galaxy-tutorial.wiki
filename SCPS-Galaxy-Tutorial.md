@@ -6,6 +6,8 @@ Learn about Galaxy and how to use it from these public resources.
 
 * [Learn Galaxy](https://galaxyproject.org/learn/) (from Galaxy Project)
 
+***
+
 ## Introduction to SCPS Galaxy
 
 .. is a specialized deployment of Galaxy with tools and datasets specific to the needs of Southern Cross Plant Science research center.
