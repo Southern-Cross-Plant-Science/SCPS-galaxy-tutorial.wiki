@@ -1,4 +1,4 @@
-#Welcome to SCPS Galaxy Documentiation
+# Welcome to SCPS Galaxy Documentiation
 
 In this page you will find the technical documentation, user guides, and use-case tutorials for SCPS Galaxy.
 
