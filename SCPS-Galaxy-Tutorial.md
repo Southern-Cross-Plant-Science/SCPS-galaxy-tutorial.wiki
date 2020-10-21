@@ -35,6 +35,7 @@ Main tools: consist of tools for analyses that are commonly used in SCPS (e.g. p
 1. find genes of your interest via a free-text search
 2. get the annotation of subset list of gene IDs of interest
 3. from a list of gene IDs, retrieve the nucleotide or protein sequences
+4. from a genome region, get the ist of gene IDs and annotation, if available
 <br/>
 
 
