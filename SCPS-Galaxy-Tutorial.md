@@ -32,10 +32,9 @@ Main tools: consist of tools for analyses that are commonly used in SCPS (e.g. p
 <br/>
 
 **Genomics tools** is a collection of utilities to search and retrieve information/data from SCPS focus genomes. For a genome of interest, you can:
-1. view genome-wide annotation (if done already) of genomes
+1. find genes of your interest via a free-text search
 2. get the annotation of subset list of gene IDs of interest
 3. from a list of gene IDs, retrieve the nucleotide or protein sequences
-4. find genes of your interest via a free-text search
 <br/>
 
 
