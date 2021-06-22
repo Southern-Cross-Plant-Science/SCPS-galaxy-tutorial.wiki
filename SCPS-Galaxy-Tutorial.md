@@ -92,7 +92,8 @@ The **NCBI Blast plus Blastn** interface tool is shown below as an example. It's
 
 <!-- <img src="https://cloudstor.aarnet.edu.au/plus/s/S51WanwVbvfbRn2/download" width="750"> -->
 <!-- <img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy/blob/master/scps_gxy_decypherTBP.png" width="750"> -->
-<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy-tutorial/blob/master/scps_galaxy_ncbi_blastn.jpg width="750">
+
+<img src="https://github.com/Southern-Cross-Plant-Science/SCPS-galaxy-tutorial/blob/master/scps_galaxy_ncbi_blastn.jpg" width="750">
 <br/>
 <br/>
 
